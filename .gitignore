@@ -1,0 +1,62 @@
+# --- Dependencies ---
+node_modules/
+.pnpm-store/
+
+# --- Build output ---
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# --- Environment ---
+# Ignore real env files anywhere, but keep the committed example.
+.env
+.env.*
+!.env.example
+
+# --- Local databases (SQLite dev store) ---
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# --- Logs ---
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Test output ---
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+
+# --- Eval artifacts (generated locally, not committed) ---
+evals/out/
+evals/results/
+
+# --- Caches ---
+.cache/
+.vite/
+.eslintcache
+.parcel-cache/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Editors / IDEs ---
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+
+# --- Misc ---
+*.tgz
+.tmp/

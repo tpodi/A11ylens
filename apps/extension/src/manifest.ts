@@ -3,7 +3,7 @@ export default {
   name: "A11yLens",
   version: "0.0.1",
   description: "Scan the current page for WCAG 2.2 A/AA accessibility violations.",
-  permissions: ["activeTab", "scripting", "storage"],
+  permissions: ["activeTab", "scripting", "storage", "sidePanel"],
   action: {
     default_title: "Scan page for accessibility issues",
   },

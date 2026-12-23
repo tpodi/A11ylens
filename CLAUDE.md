@@ -18,6 +18,7 @@
 - Before implementing, propose a plan and wait for approval.
 - Run `pnpm test` after every change; never leave the tree red.
 - Prefer small PRs; summarize decisions in the PR description.
+- Use Conventional Commits (`type(scope): description`, e.g. `feat(backend): add scan endpoint`); we have no task IDs, so never include one.
 - Do not invent product requirements; if the spec is ambiguous, ask.
 
 ## Do NOT

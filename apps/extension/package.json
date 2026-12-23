@@ -1,0 +1,29 @@
+{
+  "name": "@a11ylens/extension",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest run",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@a11ylens/shared": "workspace:*",
+    "axe-core": "^4.10.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "happy-dom": "^15.0.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.0",
+    "vite-plugin-web-extension": "^4.5.1",
+    "vitest": "^2.1.8"
+  }
+}

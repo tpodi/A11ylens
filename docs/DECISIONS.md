@@ -57,6 +57,11 @@ Short, durable decisions with context and consequences. One entry per decision. 
 **Decision:** `pnpm evals` must pass before merging changes to the scan, explain, or fix paths.
 **Consequences:** PRs that change LLM behavior include updated eval numbers.
 
+### 2026-12-24 — Evals gate dormant until the evals package exists
+**Status:** accepted
+**Context:** The root `evals` script pointed at `@a11ylens/evals`, which has no package.json yet. `pnpm --filter` with no matches exits 0, so `pnpm evals` returned green having run nothing — contradicting the "Evals are a release gate" decision above.
+**Decision:** Remove the `evals` script from root until `@a11ylens/evals` and `run-evals.ts` land. Re-add in Week 4 when the evals package exists.
+**Consequences:** `pnpm evals` now fails loudly ("command not found") rather than silently passing. No code path claims evals ran when they did not.
 ---
 
 ## Open decisions (fill as you go)
